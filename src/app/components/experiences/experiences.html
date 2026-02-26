@@ -1,0 +1,31 @@
+<section class="section experiences">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="badge">Discover</span>
+            <h2 class="section-title text-center">Tailored Experiences for <span class="grad-text">Every Journey</span>
+            </h2>
+            <p class="section-desc text-center">
+                Whether you seek adrenaline-pumping adventure or soul-soothing relaxation, we curate experiences that
+                match your unique travel style.
+            </p>
+        </div>
+
+        <div class="experience-grid">
+            @for (exp of experiences; track exp.title) {
+            <div class="exp-card reveal">
+                <div class="exp-img-wrapper">
+                    <img [src]="exp.img" [alt]="exp.title" class="exp-img">
+                    <div class="exp-badge">
+                        <lucide-icon [name]="exp.icon" [size]="20"></lucide-icon>
+                    </div>
+                </div>
+                <div class="exp-content">
+                    <h3>{{ exp.title }}</h3>
+                    <p>{{ exp.desc }}</p>
+                    <a href="#" class="learn-more">Explore Experience →</a>
+                </div>
+            </div>
+            }
+        </div>
+    </div>
+</section>

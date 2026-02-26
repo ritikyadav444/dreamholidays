@@ -1,0 +1,26 @@
+<section class="section expert-advice">
+    <div class="container">
+        <div class="advice-header reveal">
+            <h2 class="section-title">Expert Advice for the <span class="grad-text">Modern Traveler</span></h2>
+            <p class="section-desc">Get the latest tips and tricks from our travel experts to make your next journey
+                smooth and unforgettable.</p>
+            <a href="#" class="view-all">View all articles <lucide-icon [name]="ChevronRight"
+                    [size]="16"></lucide-icon></a>
+        </div>
+
+        <div class="advice-grid">
+            @for (art of articles; track art.title) {
+            <div class="advice-card reveal">
+                <div class="advice-img-wrapper">
+                    <img [src]="art.img" [alt]="art.title" class="advice-img">
+                    <span class="category-tag">{{ art.category }}</span>
+                </div>
+                <div class="advice-content">
+                    <h3>{{ art.title }}</h3>
+                    <a href="#" class="read-btn">Read More</a>
+                </div>
+            </div>
+            }
+        </div>
+    </div>
+</section>

@@ -1,0 +1,82 @@
+.expert-advice {
+    background: var(--bg-secondary);
+}
+
+.advice-header {
+    max-width: 700px;
+    margin: 0 auto 4rem;
+    text-align: center;
+}
+
+.view-all {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-top: 1.5rem;
+}
+
+.advice-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+}
+
+.advice-card {
+    background: white;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: var(--transition-smooth);
+}
+
+.advice-card:hover {
+    transform: translateY(-10px);
+}
+
+.advice-img-wrapper {
+    position: relative;
+    height: 220px;
+}
+
+.advice-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.category-tag {
+    position: absolute;
+    top: 1.5rem;
+    left: 1.5rem;
+    padding: 0.4rem 1rem;
+    background: var(--primary-color);
+    color: white;
+    border-radius: 99px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.advice-content {
+    padding: 2rem;
+}
+
+.advice-content h3 {
+    font-size: 1.35rem;
+    margin-bottom: 2rem;
+    line-height: 1.4;
+    color: var(--text-main);
+}
+
+.read-btn {
+    font-weight: 700;
+    color: var(--text-main);
+    font-size: 0.9rem;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 2px;
+}
+
+.read-btn:hover {
+    color: var(--primary-color);
+}

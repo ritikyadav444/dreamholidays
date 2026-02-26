@@ -1,0 +1,29 @@
+<header [class.scrolled]="isScrolled" class="header glass">
+    <div class="container header-content">
+        <div class="logo">
+            <span class="logo-icon">✨</span>
+            <span class="logo-text">Dream Holidays</span>
+        </div>
+
+        <nav class="desktop-nav desktop-only">
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">Destinations</a></li>
+                <li><a href="#">Packages</a></li>
+                <li><a href="#">Expert Advice</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <button class="action-btn"><lucide-icon [name]="Search" [size]="20"></lucide-icon></button>
+            <button class="action-btn desktop-only"><lucide-icon [name]="ShoppingBag"
+                    [size]="20"></lucide-icon></button>
+            <button class="action-btn user-btn">
+                <lucide-icon [name]="User" [size]="20"></lucide-icon>
+                <span class="desktop-only">Sign In</span>
+            </button>
+            <button class="action-btn mobile-only"><lucide-icon [name]="Menu" [size]="24"></lucide-icon></button>
+        </div>
+    </div>
+</header>

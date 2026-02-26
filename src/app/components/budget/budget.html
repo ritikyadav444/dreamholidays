@@ -1,0 +1,24 @@
+<section class="section budget">
+    <div class="container budget-container glass">
+        <div class="budget-info reveal">
+            <h2 class="section-title">Escape that <span class="grad-text">Matches Your Budget</span></h2>
+            <p class="section-desc">
+                We believe everyone deserves a dream holiday. That's why we've curated a range of options to suit every
+                budget, without compromising on the quality of your experience.
+            </p>
+        </div>
+
+        <div class="budget-options">
+            @for (opt of options; track opt.title) {
+            <div class="budget-card reveal">
+                <div class="budget-icon">
+                    <lucide-icon [name]="opt.icon" [size]="24"></lucide-icon>
+                </div>
+                <h3>{{ opt.title }}</h3>
+                <p class="price-range">{{ opt.price }}</p>
+                <p class="opt-desc">{{ opt.desc }}</p>
+            </div>
+            }
+        </div>
+    </div>
+</section>

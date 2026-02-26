@@ -1,0 +1,14 @@
+<app-header></app-header>
+
+<main>
+  <router-outlet></router-outlet>
+</main>
+
+<div class="mobile-only fixed-mobile-footer glass">
+  <div class="mobile-footer-icons">
+    <button class="footer-btn"><lucide-icon [name]="Home" [size]="24"></lucide-icon><span>Home</span></button>
+    <button class="footer-btn"><lucide-icon [name]="Search" [size]="24"></lucide-icon><span>Search</span></button>
+    <button class="footer-btn"><lucide-icon [name]="Book" [size]="24"></lucide-icon><span>Bookings</span></button>
+    <button class="footer-btn"><lucide-icon [name]="User" [size]="24"></lucide-icon><span>Profile</span></button>
+  </div>
+</div>

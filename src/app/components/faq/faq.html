@@ -1,0 +1,23 @@
+<section class="section faq">
+    <div class="container small-container">
+        <div class="faq-header reveal">
+            <h2 class="section-title text-center">Frequently Asked <span class="grad-text">Questions</span></h2>
+        </div>
+
+        <div class="faq-list">
+            @for (faq of faqs; track faq.q; let i = $index) {
+            <div class="faq-item reveal" [class.open]="faq.open" (click)="toggleFaq(i)">
+                <div class="faq-question">
+                    <h3>{{ faq.q }}</h3>
+                    <div class="faq-toggle">
+                        <lucide-icon [name]="faq.open ? Minus : Plus" [size]="20"></lucide-icon>
+                    </div>
+                </div>
+                <div class="faq-answer" [class.show]="faq.open">
+                    <p>{{ faq.a }}</p>
+                </div>
+            </div>
+            }
+        </div>
+    </div>
+</section>
